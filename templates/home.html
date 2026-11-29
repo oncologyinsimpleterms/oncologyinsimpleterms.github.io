@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+{{head}}
+</head>
+<body>
+{{nav}}
+<main id="main">
+<section class="hero" id="top">
+  <div class="logo-box">
+{{ribbons}}
+    <img class="wordmark" src="{{prefix}}assets/img/wordmark.webp" width="1245" height="279" alt="{{wordmark_alt}}" data-t-aria="wordmark_alt" fetchpriority="high">
+  </div>
+  <div class="hero-text">
+    <h1 class="tagline" data-t="tag">{{tag}}</h1>
+    <p class="lede" data-t="lede">{{lede}}</p>
+    <div class="ctas">
+      <a class="btn big" href="#series" data-t="cta1">{{cta1}}</a>
+      <a class="btn big ghost" href="#shorts" data-t="cta2">{{cta2}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="intro" id="intro" aria-labelledby="intro-title">
+  <h2 class="h2" id="intro-title" data-t="intro_title">{{intro_title}}</h2>
+  <div class="intro-grid" id="intro-grid">{{intro_cards}}</div>
+</section>
+
+<section class="diag" id="series" aria-labelledby="diag-title">
+  <div class="diag-inner">
+    <h2 id="diag-title" data-t="diag_title">{{diag_title}}</h2>
+    <p class="sub" data-t="diag_sub">{{diag_sub}}</p>
+    <div class="diag-row" id="diag-row">
+      <div class="col">
+        <p class="col-title" lang="en">English</p>
+        <div id="list-en" class="col">{{list_en}}</div>
+      </div>
+      <div class="stage" id="stage">
+        <div class="orbits" id="orbits" aria-hidden="true"></div>
+        <div class="idle" aria-hidden="true">
+          <p class="x">CANCER</p>
+          <p class="hint" data-t="idle_hint">{{idle_hint}}</p>
+        </div>
+        <div class="panel" id="panel" role="region" aria-labelledby="panel-title" hidden></div>
+      </div>
+      <div class="col">
+        <p class="col-title" lang="es">Español</p>
+        <div id="list-es" class="col">{{list_es}}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="shorts" id="shorts" aria-labelledby="shorts-title">
+  <h2 class="h2" id="shorts-title">Shorts</h2>
+  <ul class="strip" id="strip">{{shorts}}</ul>
+</section>
+</main>
+{{footer}}
+<script type="application/json" id="site-data">{{data}}</script>
+<script src="{{prefix}}assets/js/home.js" defer></script>
+</body>
+</html>

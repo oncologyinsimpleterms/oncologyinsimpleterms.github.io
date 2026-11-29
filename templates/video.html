@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+{{head}}
+</head>
+<body>
+{{nav}}
+<main id="main" class="vpage" style="{{vars}}">
+  <p class="crumbs"><a href="{{home}}">{{home_label}}</a> › <a href="{{home}}#series">{{series_name}}</a></p>
+  <h1>{{title}}</h1>
+  <div class="meta"><span class="chip">{{series_name}}</span><span>{{kind_line}}</span></div>
+  <div class="player{{vertical}}">
+    <a class="facade" href="{{yt_url}}" data-embed="{{embed}}" data-title="{{title_attr}}" aria-label="{{play_label}}">
+      <img src="{{thumb}}" alt="" width="480" height="360" loading="lazy" decoding="async">
+      <span class="pbtn" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="#fff"/></svg></span>
+    </a>
+  </div>
+  <div class="actions">
+    <a class="btn" href="{{yt_url}}" rel="noopener">{{watch_on_yt}}</a>
+    {{counterpart}}
+  </div>
+  <p class="disclaimer">{{disclaimer}}</p>
+{{more}}
+</main>
+{{footer}}
+<script src="{{prefix}}assets/js/video.js" defer></script>
+</body>
+</html>
