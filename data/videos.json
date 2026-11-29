@@ -75,7 +75,7 @@
       "series": "lung",
       "url": "https://www.youtube.com/watch?v=dbdl3qbF9JM",
       "thumbnail": "https://i.ytimg.com/vi/dbdl3qbF9JM/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-24T16:00:17+00:00",
       "order": 5
     },
     {
@@ -86,7 +86,7 @@
       "series": "lung",
       "url": "https://www.youtube.com/watch?v=4z3kyfx4lho",
       "thumbnail": "https://i.ytimg.com/vi/4z3kyfx4lho/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-27T16:00:18+00:00",
       "order": 6
     },
     {
@@ -141,7 +141,7 @@
       "series": "lung",
       "url": "https://www.youtube.com/watch?v=lsTedgQIMGg",
       "thumbnail": "https://i.ytimg.com/vi/lsTedgQIMGg/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-24T16:00:39+00:00",
       "order": 5
     },
     {
@@ -152,7 +152,7 @@
       "series": "lung",
       "url": "https://www.youtube.com/watch?v=NIR2bifE6sQ",
       "thumbnail": "https://i.ytimg.com/vi/NIR2bifE6sQ/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-27T16:00:27+00:00",
       "order": 6
     },
     {
@@ -163,7 +163,7 @@
       "series": "lung",
       "url": "https://www.youtube.com/shorts/I0qc1GUrLt0",
       "thumbnail": "https://i.ytimg.com/vi/I0qc1GUrLt0/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-28T16:00:05+00:00",
       "order": 1
     },
     {
@@ -174,7 +174,7 @@
       "series": "lung",
       "url": "https://www.youtube.com/shorts/Q2L-BnVESDs",
       "thumbnail": "https://i.ytimg.com/vi/Q2L-BnVESDs/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-27T16:00:30+00:00",
       "order": 2
     },
     {
@@ -185,7 +185,7 @@
       "series": "lung",
       "url": "https://www.youtube.com/shorts/3i7Py6kW9jo",
       "thumbnail": "https://i.ytimg.com/vi/3i7Py6kW9jo/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-26T16:00:05+00:00",
       "order": 3
     },
     {
@@ -196,7 +196,7 @@
       "series": "lung",
       "url": "https://www.youtube.com/shorts/m1U6RAm1AR8",
       "thumbnail": "https://i.ytimg.com/vi/m1U6RAm1AR8/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-28T15:00:23+00:00",
       "order": 1
     },
     {
@@ -207,7 +207,7 @@
       "series": "lung",
       "url": "https://www.youtube.com/shorts/2q_bcEFiYFQ",
       "thumbnail": "https://i.ytimg.com/vi/2q_bcEFiYFQ/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-27T23:30:21+00:00",
       "order": 2
     },
     {
@@ -361,7 +361,7 @@
       "series": "breast",
       "url": "https://www.youtube.com/shorts/bxV0_znOkaU",
       "thumbnail": "https://i.ytimg.com/vi/bxV0_znOkaU/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-25T23:00:36+00:00",
       "order": 2
     },
     {
@@ -372,7 +372,7 @@
       "series": "breast",
       "url": "https://www.youtube.com/shorts/FvgvpakF4YA",
       "thumbnail": "https://i.ytimg.com/vi/FvgvpakF4YA/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-27T23:00:14+00:00",
       "order": 3
     },
     {
@@ -383,7 +383,7 @@
       "series": "breast",
       "url": "https://www.youtube.com/shorts/nw5-ysjLtPY",
       "thumbnail": "https://i.ytimg.com/vi/nw5-ysjLtPY/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-26T23:00:05+00:00",
       "order": 4
     },
     {
@@ -427,7 +427,7 @@
       "series": "breast",
       "url": "https://www.youtube.com/shorts/os1CnT-gDSU",
       "thumbnail": "https://i.ytimg.com/vi/os1CnT-gDSU/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-22T18:00:04+00:00",
       "order": 4
     },
     {
@@ -548,7 +548,7 @@
       "series": "myeloma",
       "url": "https://www.youtube.com/shorts/yN3bIcA0AZk",
       "thumbnail": "https://i.ytimg.com/vi/yN3bIcA0AZk/hqdefault.jpg",
-      "published": null,
+      "published": "2026-11-21T23:00:24+00:00",
       "order": 4
     },
     {
@@ -615,6 +615,17 @@
       "url": "https://www.youtube.com/shorts/6FrG_V2e0uY",
       "thumbnail": "https://i.ytimg.com/vi/6FrG_V2e0uY/hqdefault.jpg",
       "published": null,
+      "order": 5
+    },
+    {
+      "id": "Wq53aZceSwQ",
+      "title": "7 breast changes that mean you should call your doctor",
+      "type": "short",
+      "lang": "en",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/Wq53aZceSwQ",
+      "thumbnail": "https://i.ytimg.com/vi/Wq53aZceSwQ/hqdefault.jpg",
+      "published": "2026-11-28T23:00:21+00:00",
       "order": 5
     }
   ]
