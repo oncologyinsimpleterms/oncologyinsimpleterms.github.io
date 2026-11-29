@@ -57,7 +57,8 @@ jobs:
         if: steps.commit.outputs.publish == 'true'
         run: |
           mkdir _site
-          cp -r index.html es v assets data sitemap.xml robots.txt 404.html .nojekyll _site/ && cp google*.html _site/ 2>/dev/null || true
+          cp -r index.html es v assets data sitemap.xml robots.txt 404.html .nojekyll _site/
+          cp google*.html _site/ 2>/dev/null || true
 
       - uses: actions/configure-pages@v5
         if: steps.commit.outputs.publish == 'true'
