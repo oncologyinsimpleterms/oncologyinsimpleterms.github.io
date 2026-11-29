@@ -35,7 +35,7 @@ Without a key the script reads YouTube's public feed, which lists only the newes
 
 ## Files
 
-- `site.json`: the site address (`baseUrl`) and an optional Google Analytics ID (`ga`, leave `null` for none).
+- `site.json`: the site address (`baseUrl`), the GoatCounter visitor-counter code (`goatcounter`, counts at https://oncologyinsimpleterms.goatcounter.com; set `null` to turn it off) and an optional Google Analytics ID (`ga`, leave `null` for none).
 - `data/videos.json`: every video and Short. `data/overrides.json`: your manual fixes.
 - `templates/`: page layouts. `assets/`: styles, scripts, logo pieces, share image.
 - `scripts/fetch_videos.py`, `scripts/build.py`: the two steps above. Both use only standard Python 3.11.
