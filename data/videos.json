@@ -627,6 +627,28 @@
       "thumbnail": "https://i.ytimg.com/vi/Wq53aZceSwQ/hqdefault.jpg",
       "published": "2026-11-28T23:00:21Z",
       "order": 5
+    },
+    {
+      "id": "bxrYX5uODDU",
+      "title": "¿Por qué el cáncer de pulmón se descubre tarde?",
+      "type": "short",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/bxrYX5uODDU",
+      "thumbnail": "https://i.ytimg.com/vi/bxrYX5uODDU/hqdefault.jpg",
+      "published": "2026-11-29T15:00:18Z",
+      "order": 3
+    },
+    {
+      "id": "m2JJHyGGGW8",
+      "title": "3 Things That Changed Lung Cancer Treatment",
+      "type": "short",
+      "lang": "en",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/m2JJHyGGGW8",
+      "thumbnail": "https://i.ytimg.com/vi/m2JJHyGGGW8/hqdefault.jpg",
+      "published": "2026-11-29T16:00:04Z",
+      "order": 4
     }
   ]
 }
