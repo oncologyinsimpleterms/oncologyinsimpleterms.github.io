@@ -649,6 +649,28 @@
       "thumbnail": "https://i.ytimg.com/vi/m2JJHyGGGW8/hqdefault.jpg",
       "published": "2026-11-29T16:00:04Z",
       "order": 4
+    },
+    {
+      "id": "pyo9pF_NN0g",
+      "title": "3 avances que cambiaron el cáncer de pulmón",
+      "type": "short",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/pyo9pF_NN0g",
+      "thumbnail": "https://i.ytimg.com/vi/pyo9pF_NN0g/hqdefault.jpg",
+      "published": "2026-11-30T16:00:10Z",
+      "order": 4
+    },
+    {
+      "id": "6RnHsA9rD0Y",
+      "title": "¿Voy a necesitar quimio para el cáncer de mama? No todas la necesitan 2.1",
+      "type": "short",
+      "lang": "es",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/6RnHsA9rD0Y",
+      "thumbnail": "https://i.ytimg.com/vi/6RnHsA9rD0Y/hqdefault.jpg",
+      "published": "2026-11-30T23:00:06Z",
+      "order": 6
     }
   ]
 }
