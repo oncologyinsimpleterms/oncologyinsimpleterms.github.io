@@ -693,6 +693,28 @@
       "thumbnail": "https://i.ytimg.com/vi/waHMcAPIXS0/hqdefault.jpg",
       "published": "2026-12-01T16:00:24Z",
       "order": 7
+    },
+    {
+      "id": "WLpGS9LOq10",
+      "title": "Will I need chemo for breast cancer? Not every woman does 2.1",
+      "type": "short",
+      "lang": "en",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/WLpGS9LOq10",
+      "thumbnail": "https://i.ytimg.com/vi/WLpGS9LOq10/hqdefault.jpg",
+      "published": "2026-12-01T23:00:11Z",
+      "order": 6
+    },
+    {
+      "id": "olMvTvdWh4c",
+      "title": "Oncotype DX y MammaPrint: la prueba que puede evitarle la quimio 2.3",
+      "type": "short",
+      "lang": "es",
+      "series": "other",
+      "url": "https://www.youtube.com/shorts/olMvTvdWh4c",
+      "thumbnail": "https://i.ytimg.com/vi/olMvTvdWh4c/hqdefault.jpg",
+      "published": "2026-12-02T06:00:15Z",
+      "order": 1
     }
   ]
 }
