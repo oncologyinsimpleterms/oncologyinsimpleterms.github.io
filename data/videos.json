@@ -726,6 +726,39 @@
       "thumbnail": "https://i.ytimg.com/vi/1jawz_nNpBo/hqdefault.jpg",
       "published": "2026-12-03T17:00:32Z",
       "order": 1
+    },
+    {
+      "id": "sarHGam_e3M",
+      "title": "¿Es tarde para dejar de fumar? No. Vea por qué 2.1",
+      "type": "short",
+      "lang": "es",
+      "series": "other",
+      "url": "https://www.youtube.com/shorts/sarHGam_e3M",
+      "thumbnail": "https://i.ytimg.com/vi/sarHGam_e3M/hqdefault.jpg",
+      "published": "2026-12-04T15:00:06Z",
+      "order": 2
+    },
+    {
+      "id": "WRdNaPwjXGI",
+      "title": "Cáncer de Pulmón Etapa 4 sin Mutación: Cómo la Inmunoterapia lo Cambió Todo | 8/10",
+      "type": "video",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/watch?v=WRdNaPwjXGI",
+      "thumbnail": "https://i.ytimg.com/vi/WRdNaPwjXGI/hqdefault.jpg",
+      "published": "2026-12-04T16:00:16Z",
+      "order": 8
+    },
+    {
+      "id": "zsX4lk7hVJk",
+      "title": "Stage 4 Lung Cancer Without a Mutation: How Immunotherapy Changed Everything | NSCLC 8/10",
+      "type": "video",
+      "lang": "en",
+      "series": "lung",
+      "url": "https://www.youtube.com/watch?v=zsX4lk7hVJk",
+      "thumbnail": "https://i.ytimg.com/vi/zsX4lk7hVJk/hqdefault.jpg",
+      "published": "2026-12-04T16:00:34Z",
+      "order": 8
     }
   ]
 }
