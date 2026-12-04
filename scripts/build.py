@@ -19,6 +19,7 @@ TPL = ROOT / "templates"
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 BASE = SITE["baseUrl"].rstrip("/")
 GA = SITE.get("ga")
+GOATCOUNTER = SITE.get("goatcounter")
 CHANNEL_URL = "https://www.youtube.com/@Oncologyinsimpleterms"
 OG_IMAGE = BASE + "/assets/og-image.jpg"
 
@@ -149,11 +150,16 @@ def jsonld(obj):
 
 
 def ga_snippet():
-    if not GA:
-        return ""
-    return ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
-            "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
-            "gtag('js',new Date());gtag('config','%s',{anonymize_ip:true});</script>\n") % (e(GA), e(GA))
+    """Visitor counting: GoatCounter (no cookies) and/or Google Analytics, each only when set in site.json."""
+    out = ""
+    if GOATCOUNTER:
+        out += ('<script data-goatcounter="https://%s.goatcounter.com/count" async '
+                'src="https://gc.zgo.at/count.js"></script>\n') % e(GOATCOUNTER)
+    if GA:
+        out += ('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>\n'
+                "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
+                "gtag('js',new Date());gtag('config','%s',{anonymize_ip:true});</script>\n") % (e(GA), e(GA))
+    return out
 
 
 def sort_key(v):
