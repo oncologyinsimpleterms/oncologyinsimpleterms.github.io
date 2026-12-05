@@ -759,6 +759,17 @@
       "thumbnail": "https://i.ytimg.com/vi/zsX4lk7hVJk/hqdefault.jpg",
       "published": "2026-12-04T16:00:34Z",
       "order": 8
+    },
+    {
+      "id": "txqy3Tt-L9M",
+      "title": "El cáncer de mama no es una sola enfermedad: los 3 tipos principales 2.3",
+      "type": "short",
+      "lang": "es",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/txqy3Tt-L9M",
+      "thumbnail": "https://i.ytimg.com/vi/txqy3Tt-L9M/hqdefault.jpg",
+      "published": "2026-12-04T23:00:28Z",
+      "order": 7
     }
   ]
 }
