@@ -770,6 +770,28 @@
       "thumbnail": "https://i.ytimg.com/vi/txqy3Tt-L9M/hqdefault.jpg",
       "published": "2026-12-04T23:00:28Z",
       "order": 7
+    },
+    {
+      "id": "QavEQJ82JwU",
+      "title": "Breast cancer is not one disease: the 3 main types explained 2.3",
+      "type": "short",
+      "lang": "en",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/QavEQJ82JwU",
+      "thumbnail": "https://i.ytimg.com/vi/QavEQJ82JwU/hqdefault.jpg",
+      "published": "2026-12-05T15:00:16Z",
+      "order": 7
+    },
+    {
+      "id": "If0Verv-UOk",
+      "title": "El gas invisible en su casa que causa cáncer de pulmón 2.2",
+      "type": "short",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/If0Verv-UOk",
+      "thumbnail": "https://i.ytimg.com/vi/If0Verv-UOk/hqdefault.jpg",
+      "published": "2026-12-05T15:00:39Z",
+      "order": 5
     }
   ]
 }
