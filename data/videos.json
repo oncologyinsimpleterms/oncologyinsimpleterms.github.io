@@ -792,6 +792,28 @@
       "thumbnail": "https://i.ytimg.com/vi/If0Verv-UOk/hqdefault.jpg",
       "published": "2026-12-05T15:00:39Z",
       "order": 5
+    },
+    {
+      "id": "O5XbO1FY6pI",
+      "title": "Has my breast cancer spread? Do I need a scan? 2.4",
+      "type": "short",
+      "lang": "en",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/O5XbO1FY6pI",
+      "thumbnail": "https://i.ytimg.com/vi/O5XbO1FY6pI/hqdefault.jpg",
+      "published": "2026-12-06T15:00:10Z",
+      "order": 8
+    },
+    {
+      "id": "BKsMQ9bdgoE",
+      "title": "¿Necesita una tomografía para detectar cáncer de pulmón? 2.3",
+      "type": "short",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/BKsMQ9bdgoE",
+      "thumbnail": "https://i.ytimg.com/vi/BKsMQ9bdgoE/hqdefault.jpg",
+      "published": "2026-12-06T15:00:36Z",
+      "order": 6
     }
   ]
 }
