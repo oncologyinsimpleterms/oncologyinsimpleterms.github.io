@@ -814,6 +814,28 @@
       "thumbnail": "https://i.ytimg.com/vi/BKsMQ9bdgoE/hqdefault.jpg",
       "published": "2026-12-06T15:00:36Z",
       "order": 6
+    },
+    {
+      "id": "cpMwtYv7IHs",
+      "title": "¿Le encontraron un nódulo en el pulmón? No se asuste 2.4",
+      "type": "short",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/cpMwtYv7IHs",
+      "thumbnail": "https://i.ytimg.com/vi/cpMwtYv7IHs/hqdefault.jpg",
+      "published": "2026-12-07T15:00:07Z",
+      "order": 7
+    },
+    {
+      "id": "pYTvYk9l7u0",
+      "title": "¿Se me extendió el cáncer de mama? ¿Necesito una tomografía? 2.4",
+      "type": "short",
+      "lang": "es",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/pYTvYk9l7u0",
+      "thumbnail": "https://i.ytimg.com/vi/pYTvYk9l7u0/hqdefault.jpg",
+      "published": "2026-12-07T20:00:19Z",
+      "order": 8
     }
   ]
 }
