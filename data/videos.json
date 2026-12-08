@@ -836,6 +836,39 @@
       "thumbnail": "https://i.ytimg.com/vi/pYTvYk9l7u0/hqdefault.jpg",
       "published": "2026-12-07T20:00:19Z",
       "order": 8
+    },
+    {
+      "id": "t27d3uFKSNQ",
+      "title": "Is It Too Late to Quit Smoking? No. Here's Why 2.1",
+      "type": "short",
+      "lang": "en",
+      "series": "other",
+      "url": "https://www.youtube.com/shorts/t27d3uFKSNQ",
+      "thumbnail": "https://i.ytimg.com/vi/t27d3uFKSNQ/hqdefault.jpg",
+      "published": "2026-12-08T15:00:02Z",
+      "order": 2
+    },
+    {
+      "id": "RxmPx3XPZNs",
+      "title": "Cómo Sentirse Mejor Durante el Tratamiento del Cáncer de Pulmón | 9/10",
+      "type": "video",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/watch?v=RxmPx3XPZNs",
+      "thumbnail": "https://i.ytimg.com/vi/RxmPx3XPZNs/hqdefault.jpg",
+      "published": "2026-12-08T16:00:21Z",
+      "order": 9
+    },
+    {
+      "id": "QppVbTJBiXg",
+      "title": "How to Feel Better During Lung Cancer Treatment | NSCLC 9/10",
+      "type": "video",
+      "lang": "en",
+      "series": "lung",
+      "url": "https://www.youtube.com/watch?v=QppVbTJBiXg",
+      "thumbnail": "https://i.ytimg.com/vi/QppVbTJBiXg/hqdefault.jpg",
+      "published": "2026-12-08T16:00:28Z",
+      "order": 9
     }
   ]
 }
