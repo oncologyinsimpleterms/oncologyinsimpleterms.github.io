@@ -869,6 +869,17 @@
       "thumbnail": "https://i.ytimg.com/vi/QppVbTJBiXg/hqdefault.jpg",
       "published": "2026-12-08T16:00:28Z",
       "order": 9
+    },
+    {
+      "id": "MyKQToFbpvM",
+      "title": "The Invisible Gas in Your Home That Causes Lung Cancer 2.2",
+      "type": "short",
+      "lang": "en",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/MyKQToFbpvM",
+      "thumbnail": "https://i.ytimg.com/vi/MyKQToFbpvM/hqdefault.jpg",
+      "published": "2026-12-09T15:00:26Z",
+      "order": 5
     }
   ]
 }
