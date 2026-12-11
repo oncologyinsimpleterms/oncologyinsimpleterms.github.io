@@ -891,6 +891,50 @@
       "thumbnail": "https://i.ytimg.com/vi/kjTSw5pzjHo/hqdefault.jpg",
       "published": "2026-12-10T15:00:37Z",
       "order": 6
+    },
+    {
+      "id": "4tcNxT9IKvA",
+      "title": "They Found a Nodule in Your Lung? Don't Panic 2.4",
+      "type": "short",
+      "lang": "en",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/4tcNxT9IKvA",
+      "thumbnail": "https://i.ytimg.com/vi/4tcNxT9IKvA/hqdefault.jpg",
+      "published": "2026-12-11T15:00:39Z",
+      "order": 7
+    },
+    {
+      "id": "w9HfGFoGH1I",
+      "title": "Supervivencia y Vida Después del Cáncer de Pulmón, Explicado Fácil | 10/10",
+      "type": "video",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/watch?v=w9HfGFoGH1I",
+      "thumbnail": "https://i.ytimg.com/vi/w9HfGFoGH1I/hqdefault.jpg",
+      "published": "2026-12-11T16:00:14Z",
+      "order": 10
+    },
+    {
+      "id": "xO_zb4MO4rE",
+      "title": "¿Qué es una prueba de biomarcadores? La huella digital de su cáncer de pulmón 3.1",
+      "type": "short",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/xO_zb4MO4rE",
+      "thumbnail": "https://i.ytimg.com/vi/xO_zb4MO4rE/hqdefault.jpg",
+      "published": "2026-12-11T16:00:20Z",
+      "order": 8
+    },
+    {
+      "id": "EDEDOFaiDeQ",
+      "title": "Lung Cancer Survival and Life After Treatment, Explained Simply | NSCLC 10/10",
+      "type": "video",
+      "lang": "en",
+      "series": "lung",
+      "url": "https://www.youtube.com/watch?v=EDEDOFaiDeQ",
+      "thumbnail": "https://i.ytimg.com/vi/EDEDOFaiDeQ/hqdefault.jpg",
+      "published": "2026-12-11T16:00:27Z",
+      "order": 10
     }
   ]
 }
