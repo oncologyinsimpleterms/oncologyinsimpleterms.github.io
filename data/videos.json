@@ -935,6 +935,17 @@
       "thumbnail": "https://i.ytimg.com/vi/EDEDOFaiDeQ/hqdefault.jpg",
       "published": "2026-12-11T16:00:27Z",
       "order": 10
+    },
+    {
+      "id": "Ee0zdw7wP54",
+      "title": "Las 4 etapas del cáncer de pulmón, en palabras sencillas 3.2",
+      "type": "short",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/Ee0zdw7wP54",
+      "thumbnail": "https://i.ytimg.com/vi/Ee0zdw7wP54/hqdefault.jpg",
+      "published": "2026-12-12T14:00:29Z",
+      "order": 9
     }
   ]
 }
