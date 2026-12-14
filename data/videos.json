@@ -957,6 +957,39 @@
       "thumbnail": "https://i.ytimg.com/vi/BI4rPUu_L1s/hqdefault.jpg",
       "published": "2026-12-13T15:00:15Z",
       "order": 3
+    },
+    {
+      "id": "ZeboOYzQL4o",
+      "title": "Preguntas para su primera cita con el oncólogo (cáncer de pulmón) 3.4",
+      "type": "short",
+      "lang": "es",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/ZeboOYzQL4o",
+      "thumbnail": "https://i.ytimg.com/vi/ZeboOYzQL4o/hqdefault.jpg",
+      "published": "2026-12-14T14:00:25Z",
+      "order": 10
+    },
+    {
+      "id": "KpLlRPdtpTc",
+      "title": "BRCA Genetic Testing in Breast Cancer: Who Should Get It and Why It Matters | Breast Cancer 7/7",
+      "type": "video",
+      "lang": "en",
+      "series": "breast",
+      "url": "https://www.youtube.com/watch?v=KpLlRPdtpTc",
+      "thumbnail": "https://i.ytimg.com/vi/KpLlRPdtpTc/hqdefault.jpg",
+      "published": "2026-12-14T16:00:05Z",
+      "order": 7
+    },
+    {
+      "id": "UNvFg_cdHeA",
+      "title": "Prueba Genética BRCA en Cáncer de Mama: A Quién se le Hace y Por Qué Importa | Cáncer de Seno 7/7",
+      "type": "video",
+      "lang": "es",
+      "series": "breast",
+      "url": "https://www.youtube.com/watch?v=UNvFg_cdHeA",
+      "thumbnail": "https://i.ytimg.com/vi/UNvFg_cdHeA/hqdefault.jpg",
+      "published": "2026-12-14T16:00:25Z",
+      "order": 7
     }
   ]
 }
