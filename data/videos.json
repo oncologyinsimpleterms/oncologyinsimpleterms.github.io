@@ -946,6 +946,17 @@
       "thumbnail": "https://i.ytimg.com/vi/Ee0zdw7wP54/hqdefault.jpg",
       "published": "2026-12-12T14:00:29Z",
       "order": 9
+    },
+    {
+      "id": "BI4rPUu_L1s",
+      "title": "¿Qué es el PD-L1? El gafete falso del cáncer y la inmunoterapia 3.3",
+      "type": "short",
+      "lang": "es",
+      "series": "other",
+      "url": "https://www.youtube.com/shorts/BI4rPUu_L1s",
+      "thumbnail": "https://i.ytimg.com/vi/BI4rPUu_L1s/hqdefault.jpg",
+      "published": "2026-12-13T15:00:15Z",
+      "order": 3
     }
   ]
 }
