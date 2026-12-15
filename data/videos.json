@@ -707,7 +707,7 @@
     },
     {
       "id": "olMvTvdWh4c",
-      "title": "Oncotype DX y MammaPrint: la prueba que puede evitarle la quimio 2.3",
+      "title": "Oncotype DX y MammaPrint: la prueba que puede evitarle la quimio 2.2",
       "type": "short",
       "lang": "es",
       "series": "other",
@@ -990,6 +990,28 @@
       "thumbnail": "https://i.ytimg.com/vi/UNvFg_cdHeA/hqdefault.jpg",
       "published": "2026-12-14T16:00:25Z",
       "order": 7
+    },
+    {
+      "id": "irV27v5_7t8",
+      "title": "Stages of Lung Cancer in Plain Words (Stage 1 to 4) 3.1",
+      "type": "short",
+      "lang": "en",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/irV27v5_7t8",
+      "thumbnail": "https://i.ytimg.com/vi/irV27v5_7t8/hqdefault.jpg",
+      "published": "2026-12-15T16:00:04Z",
+      "order": 8
+    },
+    {
+      "id": "r8ONA6AqJ44",
+      "title": "¿Qué es la anemia? Hemoglobina baja, médula ósea y biometría hemática | Anemia 1/11",
+      "type": "video",
+      "lang": "es",
+      "series": "other",
+      "url": "https://www.youtube.com/watch?v=r8ONA6AqJ44",
+      "thumbnail": "https://i.ytimg.com/vi/r8ONA6AqJ44/hqdefault.jpg",
+      "published": "2026-12-15T16:00:06Z",
+      "order": 1
     }
   ]
 }
