@@ -18,7 +18,7 @@ Series and language are guessed from the title (for example "pulmón" means lung
 { "VIDEO_ID": { "series": "breast", "lang": "es" } }
 ```
 
-Series keys: `lung`, `breast`, `myeloma`, `cervical`, `blood`, `channel` (the intro videos). A diagnosis appears on the site only after it has at least one video.
+Series keys: `lung`, `breast`, `myeloma`, `anemia`, `cervical`, `blood`, `channel` (the intro videos). Anemia titles are matched by words like anemia, hemoglobin, iron or hierro, or by an episode number out of 11 ("3/11"). Anything filed under More topics is looked at again on every run, so a new rule also moves older uploads. A diagnosis appears on the site only after it has at least one video.
 
 ### Without the API key, renamed older videos won't sync
 

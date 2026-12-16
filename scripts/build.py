@@ -28,6 +28,7 @@ SERIES = [
     {"key": "lung", "color": "#B8C7D6", "en": "Lung cancer", "es": "Cáncer de pulmón"},
     {"key": "breast", "color": "#E84A8A", "en": "Breast cancer", "es": "Cáncer de mama"},
     {"key": "myeloma", "color": "#C04A7C", "en": "Multiple myeloma", "es": "Mieloma múltiple"},
+    {"key": "anemia", "color": "#B5344A", "en": "Anemia", "es": "Anemia"},
     {"key": "cervical", "color": "#14B3A8", "en": "Cervical cancer", "es": "Cáncer de cuello uterino"},
     {"key": "blood", "color": "#E04545", "en": "Blood donation", "es": "Donación de sangre"},
     {"key": "other", "color": "#88A795", "en": "More topics", "es": "Otros temas"},
