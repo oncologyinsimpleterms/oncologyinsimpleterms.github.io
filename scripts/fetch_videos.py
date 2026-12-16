@@ -53,6 +53,8 @@ SERIES_RULES = [
     ("lung", r"\blungs?\b|pulm[oó]n"),
     ("cervical", r"cervical|cervix|cuello uterino|\bvph\b|\bhpv\b|papanicolaou|\bpap\b"),
     ("blood", r"blood donation|donate blood|donar sangre|donaci[oó]n de sangre|\bdonors?\b|\bdonantes?\b"),
+    # Anemia series (11 episodes). The "N/11" fallback catches English titles that leave out the word.
+    ("anemia", r"an[eé]mia|hemoglobin|ferritin|\biron\b|hierro|\bb12\b|[aá]cido f[oó]lico|\bfolate\b|\b\d{1,2}\s*/\s*11\b"),
     ("channel", r"\bintro\b|introduction|introducci[oó]n"),
 ]
 
@@ -61,13 +63,13 @@ se lo le sobre mi usted cáncer cancer seno senos mama mieloma pulmón pulmon et
 antes según debe saber hacer tiene tener puede señales síntomas qué parte nunca fumó culpa pastillas terapia
 dirigidas quimioterapia recién diagnosticado diagnosticada cirugía radiación mejor opción médula células
 hematólogo responde años mujeres buena noticia detectar tiempo entender salir adelante durante efectos
-secundarios diaria prevenir dejar fumar""".split())
+secundarios diaria prevenir dejar fumar hierro hemoglobina baja bajo médula ósea sangre cansado cansada""".split())
 EN_WORDS = set("""the and of to a an is are your you what how when why with for in on it it's its after
 before do does did i my me cancer breast lung should know every family finding early just diagnosed tests
 that guide treatment surgery radiation better choice can be removed year screening explained start self
 exam step making sense hormone therapy targeted pills type getting through side effects daily life
 never smoked not fault warning signs ignore often found late women will get good news insurance means
-called need right away cause answers rule diagnosed""".split())
+called need right away cause answers rule diagnosed iron low blood tired""".split())
 ACCENTS = re.compile(r"[ñáéíóúü¿¡]", re.I)
 WORD = re.compile(r"[a-záéíóúüñ']+", re.I)
 
@@ -239,6 +241,16 @@ def merge(existing, fetched, overrides, prune=False):
                 del by_id[i]
         elif gone:
             print("warning: API returned far fewer videos than before; not removing anything", file=sys.stderr)
+
+    # Anything still filed under "other" gets another look, so a new series rule
+    # (like anemia) also picks up videos that were already on the site.
+    for v in by_id.values():
+        if v.get("series") == "other" and "series" not in overrides.get(v["id"], {}):
+            s = guess_series(v["title"])
+            if s != "other":
+                notes.append("series other -> %s: %s" % (s, v["title"]))
+                v["series"] = s
+                v["order"] = parse_order(v["title"])
 
     # Overrides win.
     for vid, ov in overrides.items():
