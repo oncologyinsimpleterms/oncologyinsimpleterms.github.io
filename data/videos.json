@@ -710,33 +710,33 @@
       "title": "Oncotype DX y MammaPrint: la prueba que puede evitarle la quimio 2.2",
       "type": "short",
       "lang": "es",
-      "series": "other",
+      "series": "breast",
       "url": "https://www.youtube.com/shorts/olMvTvdWh4c",
       "thumbnail": "https://i.ytimg.com/vi/olMvTvdWh4c/hqdefault.jpg",
       "published": "2026-12-02T06:00:15Z",
-      "order": 1
+      "order": 6.5
     },
     {
       "id": "1jawz_nNpBo",
       "title": "Oncotype DX and MammaPrint: the test that can spare you chemo 2.2",
       "type": "short",
       "lang": "en",
-      "series": "other",
+      "series": "breast",
       "url": "https://www.youtube.com/shorts/1jawz_nNpBo",
       "thumbnail": "https://i.ytimg.com/vi/1jawz_nNpBo/hqdefault.jpg",
       "published": "2026-12-03T17:00:32Z",
-      "order": 1
+      "order": 6.5
     },
     {
       "id": "sarHGam_e3M",
       "title": "¿Es tarde para dejar de fumar? No. Vea por qué 2.1",
       "type": "short",
       "lang": "es",
-      "series": "other",
+      "series": "lung",
       "url": "https://www.youtube.com/shorts/sarHGam_e3M",
       "thumbnail": "https://i.ytimg.com/vi/sarHGam_e3M/hqdefault.jpg",
       "published": "2026-12-04T15:00:06Z",
-      "order": 2
+      "order": 4.5
     },
     {
       "id": "WRdNaPwjXGI",
@@ -842,11 +842,11 @@
       "title": "Is It Too Late to Quit Smoking? No. Here's Why 2.1",
       "type": "short",
       "lang": "en",
-      "series": "other",
+      "series": "lung",
       "url": "https://www.youtube.com/shorts/t27d3uFKSNQ",
       "thumbnail": "https://i.ytimg.com/vi/t27d3uFKSNQ/hqdefault.jpg",
       "published": "2026-12-08T15:00:02Z",
-      "order": 2
+      "order": 4.5
     },
     {
       "id": "RxmPx3XPZNs",
@@ -952,11 +952,11 @@
       "title": "¿Qué es el PD-L1? El gafete falso del cáncer y la inmunoterapia 3.3",
       "type": "short",
       "lang": "es",
-      "series": "other",
+      "series": "lung",
       "url": "https://www.youtube.com/shorts/BI4rPUu_L1s",
       "thumbnail": "https://i.ytimg.com/vi/BI4rPUu_L1s/hqdefault.jpg",
       "published": "2026-12-13T15:00:15Z",
-      "order": 3
+      "order": 9.5
     },
     {
       "id": "ZeboOYzQL4o",
