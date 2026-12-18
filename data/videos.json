@@ -1067,6 +1067,28 @@
       "thumbnail": "https://i.ytimg.com/vi/VgQX_2BVQ24/hqdefault.jpg",
       "published": "2026-12-18T14:00:23Z",
       "order": 9
+    },
+    {
+      "id": "0CmDGEOJtb0",
+      "title": "Falta de hierro: la anemia más común y ¿a dónde se fue el hierro? | Anemia 2/11",
+      "type": "video",
+      "lang": "es",
+      "series": "anemia",
+      "url": "https://www.youtube.com/watch?v=0CmDGEOJtb0",
+      "thumbnail": "https://i.ytimg.com/vi/0CmDGEOJtb0/hqdefault.jpg",
+      "published": "2026-12-18T16:00:12Z",
+      "order": 2
+    },
+    {
+      "id": "l3W74IiEjnk",
+      "title": "7 Questions to Ask at Your First Lung Cancer Visit 3.4",
+      "type": "short",
+      "lang": "en",
+      "series": "lung",
+      "url": "https://www.youtube.com/shorts/l3W74IiEjnk",
+      "thumbnail": "https://i.ytimg.com/vi/l3W74IiEjnk/hqdefault.jpg",
+      "published": "2026-12-18T16:00:13Z",
+      "order": 11
     }
   ]
 }
