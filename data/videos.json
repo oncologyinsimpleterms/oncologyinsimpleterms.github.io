@@ -1095,11 +1095,11 @@
       "title": "How tamoxifen works (and the side effects to watch for) 3.1",
       "type": "short",
       "lang": "en",
-      "series": "other",
+      "series": "breast",
       "url": "https://www.youtube.com/shorts/2EVH1Pgf3QI",
       "thumbnail": "https://i.ytimg.com/vi/2EVH1Pgf3QI/hqdefault.jpg",
       "published": "2026-12-19T12:00:05Z",
-      "order": 1
+      "order": 9
     },
     {
       "id": "lzWQFJIRCZc",
@@ -1117,11 +1117,11 @@
       "title": "Tamoxifeno: cómo funciona y cuándo llamar a su doctor 3.2",
       "type": "short",
       "lang": "es",
-      "series": "other",
+      "series": "breast",
       "url": "https://www.youtube.com/shorts/RO_GB0QSO1E",
       "thumbnail": "https://i.ytimg.com/vi/RO_GB0QSO1E/hqdefault.jpg",
       "published": "2026-12-20T11:00:31Z",
-      "order": 1
+      "order": 10
     }
   ]
 }
