@@ -49,7 +49,8 @@ NS = {
 # First match wins. "channel" is last so "Introduction to lung cancer" stays lung.
 SERIES_RULES = [
     ("myeloma", r"myeloma|mieloma|plasma"),
-    ("breast", r"breast|\bmamas?\b|\bsenos?\b|mamograf|mammogra"),
+    ("breast", r"breast|\bmamas?\b|\bsenos?\b|mamograf|mammogra|tamox|letrozol|anastrozol|exemestan|aromata[sz]|"
+               r"antihormon|hot flash|bochorno|sofoco"),
     ("lung", r"\blungs?\b|pulm[oó]n"),
     ("cervical", r"cervical|cervix|cuello uterino|\bvph\b|\bhpv\b|papanicolaou|\bpap\b"),
     ("blood", r"blood donation|donate blood|donar sangre|donaci[oó]n de sangre|\bdonors?\b|\bdonantes?\b"),
