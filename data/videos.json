@@ -1122,6 +1122,28 @@
       "thumbnail": "https://i.ytimg.com/vi/RO_GB0QSO1E/hqdefault.jpg",
       "published": "2026-12-20T11:00:31Z",
       "order": 10
+    },
+    {
+      "id": "gKazvZT2qDs",
+      "title": "Aromatase inhibitors and joint pain 3.2",
+      "type": "short",
+      "lang": "en",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/gKazvZT2qDs",
+      "thumbnail": "https://i.ytimg.com/vi/gKazvZT2qDs/hqdefault.jpg",
+      "published": "2026-12-21T12:00:37Z",
+      "order": 10
+    },
+    {
+      "id": "o3XI9Wkc4lc",
+      "title": "How to Treat Iron Deficiency: Iron Pills, IV Iron and What Food Can Do 3/11",
+      "type": "video",
+      "lang": "en",
+      "series": "anemia",
+      "url": "https://www.youtube.com/watch?v=o3XI9Wkc4lc",
+      "thumbnail": "https://i.ytimg.com/vi/o3XI9Wkc4lc/hqdefault.jpg",
+      "published": "2026-12-21T16:00:20Z",
+      "order": 3
     }
   ]
 }
