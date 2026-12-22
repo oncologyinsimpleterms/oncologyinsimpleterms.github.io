@@ -1144,6 +1144,28 @@
       "thumbnail": "https://i.ytimg.com/vi/o3XI9Wkc4lc/hqdefault.jpg",
       "published": "2026-12-21T16:00:20Z",
       "order": 3
+    },
+    {
+      "id": "9bGZVdpsl3E",
+      "title": "¿Le duelen las articulaciones con letrozol o anastrozol? Esto ayuda 3.3",
+      "type": "short",
+      "lang": "es",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/9bGZVdpsl3E",
+      "thumbnail": "https://i.ytimg.com/vi/9bGZVdpsl3E/hqdefault.jpg",
+      "published": "2026-12-22T10:00:24Z",
+      "order": 11
+    },
+    {
+      "id": "ldV6q89K17w",
+      "title": "Cómo tratar la falta de hierro: pastillas, hierro por la vena y comida | Anemia 3/11",
+      "type": "video",
+      "lang": "es",
+      "series": "anemia",
+      "url": "https://www.youtube.com/watch?v=ldV6q89K17w",
+      "thumbnail": "https://i.ytimg.com/vi/ldV6q89K17w/hqdefault.jpg",
+      "published": "2026-12-22T16:00:10Z",
+      "order": 3
     }
   ]
 }
