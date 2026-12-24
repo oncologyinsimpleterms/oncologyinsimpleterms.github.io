@@ -1177,6 +1177,28 @@
       "thumbnail": "https://i.ytimg.com/vi/oxhM--gE_Fc/hqdefault.jpg",
       "published": "2026-12-23T13:00:37Z",
       "order": 11
+    },
+    {
+      "id": "fUBsSBOx_Ug",
+      "title": "¿Quiere dejar su pastilla del cáncer de mama? Escuche esto primero 3.4",
+      "type": "short",
+      "lang": "es",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/fUBsSBOx_Ug",
+      "thumbnail": "https://i.ytimg.com/vi/fUBsSBOx_Ug/hqdefault.jpg",
+      "published": "2026-12-24T12:00:12Z",
+      "order": 12
+    },
+    {
+      "id": "qAhLG1GZ8YU",
+      "title": "Anemia of Chronic Disease and Kidney Disease: Normal Iron, Still Anemic 4/11",
+      "type": "video",
+      "lang": "en",
+      "series": "anemia",
+      "url": "https://www.youtube.com/watch?v=qAhLG1GZ8YU",
+      "thumbnail": "https://i.ytimg.com/vi/qAhLG1GZ8YU/hqdefault.jpg",
+      "published": "2026-12-24T16:00:38Z",
+      "order": 4
     }
   ]
 }
