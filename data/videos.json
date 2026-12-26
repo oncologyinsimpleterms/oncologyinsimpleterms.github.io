@@ -1232,6 +1232,17 @@
       "thumbnail": "https://i.ytimg.com/vi/oD5CXgVONLw/hqdefault.jpg",
       "published": "2026-12-26T14:00:08Z",
       "order": 13
+    },
+    {
+      "id": "XukXueXYNXw",
+      "title": "6 Cancer Myths Doctors Hear Every Week (What the Studies Actually Show)",
+      "type": "video",
+      "lang": "en",
+      "series": "other",
+      "url": "https://www.youtube.com/watch?v=XukXueXYNXw",
+      "thumbnail": "https://i.ytimg.com/vi/XukXueXYNXw/hqdefault.jpg",
+      "published": "2026-12-26T16:00:36Z",
+      "order": 1
     }
   ]
 }
