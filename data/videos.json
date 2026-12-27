@@ -1243,6 +1243,17 @@
       "thumbnail": "https://i.ytimg.com/vi/XukXueXYNXw/hqdefault.jpg",
       "published": "2026-12-26T16:00:36Z",
       "order": 1
+    },
+    {
+      "id": "istDjQ9x7As",
+      "title": "¿Por qué le darían quimio ANTES de la cirugía? Cáncer de mama 4.2",
+      "type": "short",
+      "lang": "es",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/istDjQ9x7As",
+      "thumbnail": "https://i.ytimg.com/vi/istDjQ9x7As/hqdefault.jpg",
+      "published": "2026-12-27T13:00:06Z",
+      "order": 14
     }
   ]
 }
