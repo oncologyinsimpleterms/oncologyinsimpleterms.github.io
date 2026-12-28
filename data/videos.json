@@ -1254,6 +1254,28 @@
       "thumbnail": "https://i.ytimg.com/vi/istDjQ9x7As/hqdefault.jpg",
       "published": "2026-12-27T13:00:06Z",
       "order": 14
+    },
+    {
+      "id": "gc6FCFgAaUA",
+      "title": "Vitamin B12 Deficiency: Tingling Feet, Big Red Cells and Folate Explained 5/11",
+      "type": "video",
+      "lang": "en",
+      "series": "anemia",
+      "url": "https://www.youtube.com/watch?v=gc6FCFgAaUA",
+      "thumbnail": "https://i.ytimg.com/vi/gc6FCFgAaUA/hqdefault.jpg",
+      "published": "2026-12-28T12:00:01Z",
+      "order": 5
+    },
+    {
+      "id": "JYDAyKxqjc0",
+      "title": "Cáncer de mama HER2 positivo: así es el tratamiento (TCHP) 4.3",
+      "type": "short",
+      "lang": "es",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/JYDAyKxqjc0",
+      "thumbnail": "https://i.ytimg.com/vi/JYDAyKxqjc0/hqdefault.jpg",
+      "published": "2026-12-28T13:00:30Z",
+      "order": 15
     }
   ]
 }
