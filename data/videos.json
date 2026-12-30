@@ -1309,6 +1309,17 @@
       "thumbnail": "https://i.ytimg.com/vi/cZgJzKCY2Sk/hqdefault.jpg",
       "published": "2026-12-29T14:00:13Z",
       "order": 16
+    },
+    {
+      "id": "BcYl6FdCZBo",
+      "title": "Why give chemo BEFORE breast cancer surgery? 4.2",
+      "type": "short",
+      "lang": "en",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/BcYl6FdCZBo",
+      "thumbnail": "https://i.ytimg.com/vi/BcYl6FdCZBo/hqdefault.jpg",
+      "published": "2026-12-30T14:00:22Z",
+      "order": 13
     }
   ]
 }
