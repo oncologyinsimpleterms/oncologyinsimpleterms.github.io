@@ -1320,6 +1320,28 @@
       "thumbnail": "https://i.ytimg.com/vi/BcYl6FdCZBo/hqdefault.jpg",
       "published": "2026-12-30T14:00:22Z",
       "order": 13
+    },
+    {
+      "id": "aL_WFQ2jO1g",
+      "title": "Hemolytic Anemia Explained: Yellow Eyes, Dark Urine and the Coombs Test 6/11",
+      "type": "video",
+      "lang": "en",
+      "series": "anemia",
+      "url": "https://www.youtube.com/watch?v=aL_WFQ2jO1g",
+      "thumbnail": "https://i.ytimg.com/vi/aL_WFQ2jO1g/hqdefault.jpg",
+      "published": "2026-12-31T12:00:34Z",
+      "order": 6
+    },
+    {
+      "id": "H3zIIo2t9Ek",
+      "title": "HER2 positive breast cancer: what is the TCHP plan? 4.3",
+      "type": "short",
+      "lang": "en",
+      "series": "breast",
+      "url": "https://www.youtube.com/shorts/H3zIIo2t9Ek",
+      "thumbnail": "https://i.ytimg.com/vi/H3zIIo2t9Ek/hqdefault.jpg",
+      "published": "2026-12-31T14:00:09Z",
+      "order": 14
     }
   ]
 }
